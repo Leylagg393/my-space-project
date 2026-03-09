@@ -46,7 +46,7 @@ const Ships = () => {
                                 </h3>
                                 
                                 <p className='text-xl italic font-medium mb-6 text-gray-300'>
-                                    "{ship.slogan}"
+                                    {ship.slogan}
                                 </p>
                                 
                                 <div className='mt-6 pt-6 border-t border-white/5'>

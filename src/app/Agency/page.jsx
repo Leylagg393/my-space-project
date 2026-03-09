@@ -56,7 +56,7 @@ const Agency = () => {
         {/* Секция: Цитата (Финальный акцент) */}
         <div className='mt-40 relative py-20 overflow-hidden rounded-[50px] border border-white/5 bg-gradient-to-b from-zinc-900/50 to-transparent'>
           <div className='relative z-10 text-center max-w-3xl mx-auto px-6'>
-             <div className='text-blue-500 text-4xl mb-6 font-serif'>"</div>
+             <div className='text-blue-500 text-4xl mb-6 font-serif'></div>
              <p className='text-3xl md:text-4xl font-light italic text-gray-200 leading-tight'>
                Космос — это не предел. Это только начало нашей общей истории.
              </p>

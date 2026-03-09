@@ -51,7 +51,7 @@ async function ShipDetail({params}){
                         </h1>
                         
                         <p className="text-xl italic text-blue-400 mt-4 italic font-light">
-                           "{ship.slogan}"
+                           {ship.slogan}
                         </p>
                         
                         <p className="mt-8 text-gray-400 leading-relaxed text-lg border-l-2 border-blue-500 pl-6">
